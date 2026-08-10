@@ -1,0 +1,206 @@
+name: Project submission
+description: Submit a project for website publication and promotional materials.
+title: "[Project Submission]: "
+labels:
+  - project-submission
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to submit the project information and materials required for website publication and promotion.
+        The project authors must verify the technical content, and a faculty member must approve all materials before public release.
+
+  - type: input
+    id: project-name
+    attributes:
+      label: Project name
+      description: Enter the official project name to be used in public communications.
+      placeholder: SHARPy Cantilever Stiffness Identification
+    validations:
+      required: true
+
+  - type: textarea
+    id: descriptions
+    attributes:
+      label: Chinese and English project descriptions
+      description: In each language, use one or two sentences to explain the problem the project addresses and the results it provides.
+      placeholder: |
+        Chinese:
+
+        English:
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Project category
+      options:
+        - Research Code
+        - Data or Model
+        - Software Tool
+        - Publication or Research Output
+        - Online Demo
+        - Educational Resource
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: keywords
+    attributes:
+      label: Keywords
+      description: Provide 3–6 keywords separated by commas.
+      placeholder: aeroelasticity, SHARPy, Python
+    validations:
+      required: true
+
+  - type: input
+    id: project-url
+    attributes:
+      label: Primary public project URL
+      description: Provide the most stable and comprehensive public link, such as the project website or GitHub repository.
+      placeholder: https://github.com/owner/repository
+    validations:
+      required: true
+
+  - type: textarea
+    id: paper-pdf
+    attributes:
+      label: The pdf document of the paper
+      description: Drag and drop the pdf document of the paper here, or provide a stable shared link to the file. The preferred file format is .pdf.
+      placeholder: Attach the document or provide its shared link.
+    validations:
+      required: false
+
+  - type: dropdown
+    id: research-studio-consent
+    attributes:
+      label: Research Studio draft generation consent
+      description: If you uploaded a paper PDF and project news, poster, or video materials are not yet available, may we use [Microsoft Research Studio](https://github.com/microsoft/ResearchStudio) to prepare initial drafts automatically? We will share the drafts in this issue as editable starting points for review and further refinement.
+      options:
+        - Yes, I agree
+        - No, I do not agree
+        - Not applicable; I did not upload a paper PDF
+    validations:
+      required: true
+
+  - type: textarea
+    id: related-links
+    attributes:
+      label: Additional public links
+      description: Add links to papers, source code, data, demos, or existing videos. Enter "None" if there are no additional links.
+      placeholder: |
+        Paper:
+        Source code:
+        Data:
+        Demo:
+        Video:
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: requested-materials
+    attributes:
+      label: Requested publication and promotional outputs
+      description: Select all outputs that should be produced or published.
+      options:
+        - label: Project page on the official website
+        - label: Word project introduction or press release
+        - label: Poster, cover image, or showcase graphic
+        - label: Project introduction or demonstration video
+        - label: Content for Bilibili, YouTube, or other media platforms
+
+  - type: textarea
+    id: introduction-document
+    attributes:
+      label: Word project introduction
+      description: Drag and drop the Word project introduction here, or provide a stable shared link to the file. The preferred file format is .docx.
+      placeholder: Attach the document or provide its shared link.
+    validations:
+      required: false
+
+  - type: textarea
+    id: poster
+    attributes:
+      label: Poster
+      description: Drag and drop the authorized poster here, or provide a stable shared link. Include the editable source file whenever possible.
+      placeholder: Attach the poster or provide its shared link.
+    validations:
+      required: false
+
+  - type: textarea
+    id: representative-images
+    attributes:
+      label: Representative images
+      description: Drag and drop one or more authorized images that best represent the project, or provide a stable shared link.
+      placeholder: Attach the images or provide their shared links.
+    validations:
+      required: false
+
+  - type: textarea
+    id: video-materials
+    attributes:
+      label: Video
+      description: Drag and drop a small video here, or provide a stable shared link for a large video. Include any related source materials when available.
+      placeholder: Attach the video or provide its shared link.
+    validations:
+      required: false
+
+  - type: input
+    id: project-lead
+    attributes:
+      label: Project lead
+      description: Enter the project lead's name and, if available, their GitHub username.
+      placeholder: Name (@username)
+    validations:
+      required: true
+
+  - type: input
+    id: contact
+    attributes:
+      label: Contact information
+      description: Provide contact details for material requests, review, and future updates. This repository is private.
+      placeholder: name@example.com
+    validations:
+      required: true
+
+  - type: dropdown
+    id: author-confirmation
+    attributes:
+      label: Technical content verification status
+      options:
+        - Verified by the project authors
+        - Awaiting verification by the project authors
+    validations:
+      required: true
+
+  - type: dropdown
+    id: display-permission
+    attributes:
+      label: Publication permission status
+      options:
+        - Approved for display on the official website and public media
+        - Awaiting approval from a faculty member or the project team
+        - For internal preparation only; not yet approved for public release
+    validations:
+      required: true
+
+  - type: textarea
+    id: restrictions
+    attributes:
+      label: Restricted content and additional notes
+      description: Identify any unpublished or sensitive materials, unclear third-party permissions, or content that cannot yet be released. Enter "None" if there are no restrictions.
+      placeholder: None
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: acknowledgement
+    attributes:
+      label: Submission acknowledgement
+      options:
+        - label: I have identified all content that cannot yet be released or requires additional approval.
+          required: true
+        - label: I understand that approval from the project authors and a faculty member is required before public release.
+          required: true
